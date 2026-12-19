@@ -29,7 +29,7 @@ Whether you are a long-time backgammon enthusiast or just discovering the game, 
 
 Get the game on Google Play:
 
-"Download Fair Nardy" (https://play.google.com/store/apps/details?id=com.fairnardy.app)
+Download Fair Nardy https://play.google.com/store/apps/details?id=com.fairnardy.app
 
 ❓ Frequently Asked Questions
 
