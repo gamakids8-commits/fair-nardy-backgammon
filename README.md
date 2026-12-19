@@ -2,8 +2,7 @@ Fair Nardy – Free Offline Backgammon Game for Android
 
 Looking for the best offline backgammon game for Android? Meet Fair Nardy by GaMa Games — play Short Nardy and Long Nardy, challenge AI opponents, and enjoy fair dice without an internet connection.
 
-Download FairNardy https://img.shields.io/badge/Google_Play-Download-green?logo=googleplay
-https://play.google.com/store/apps/details?id=com.fairnardy.app
+""Download Fair Nardy" (https://play.google.com/store/apps/details?id=com.fairnardy.app)
 
 What Is Fair Nardy?
 
